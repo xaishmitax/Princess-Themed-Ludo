@@ -1,0 +1,2 @@
+{ "compilerOptions": { "target": "es2019", "strict": true, "outDir": "dist", "lib": ["es2019", "dom"] },
+  "files": ["rules.ts", "main.ts"] }
